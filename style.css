@@ -1,0 +1,189 @@
+
+
+/* Custom CSS */
+:root{
+    --pink:rgb(0, 50, 143);
+}
+section {
+  padding: 80px 0;
+}
+.collapse {
+    justify-content: flex-end;
+}
+
+.collapse .nav-link {
+    color: #19191a; /* Color on hover */
+    text-decoration:none; /* Optional: underline effect */
+
+}
+.collapse .nav-link :hover{
+    color: var(--pink);
+
+}
+
+
+.hero-section h1{
+    align-items: center;
+}
+
+.carousel-image-size {
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  object-fit: cover;
+  width: 100%;
+  
+}
+.carousel-caption {
+  bottom: 220px;
+  text-align: center; /* Center the text */
+  display: flex; /* Use flexbox */
+  flex-direction: column; /* Arrange items vertically */
+  justify-content: center; /* Center vertically */
+  align-items: center; /* Center horizontally */
+}
+.carousel-caption h5 {
+  font-size: 45px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-top: 50%;
+}
+.carousel-caption p {
+  width: 60%;
+  margin: auto;
+  font-size: 18px;
+  line-height: 1.9;
+}
+#news {
+  background-color: #e9ecef;
+}
+.same-size-img {
+    height: 200px; /* Fixed height for images */
+    object-fit: cover; /* Keep aspect ratio */
+    width: 100%; /* Full width */
+}
+
+.custom-header {
+background-color: #05393d; /* Custom background color */
+color: white; /* Custom text color */
+font-size: 17px; /* Custom font size */
+text-align: center; /* Center the text */
+padding: 9px; /* Add some padding */
+} 
+.hover-card {
+    transition: transform 0.1s ease, box-shadow 0.1s ease; /* Smooth transition for transform and shadow */
+}
+
+.hover-card:hover {
+    transform: translateY(18px); /* Move the card up */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* Add shadow on hover */
+}
+#services {
+  background-color: #dee2e6;
+}
+#contact {
+  background-color: #ced4da;
+}
+.animated-section {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.5s ease-in-out;
+}
+.animated-section.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+.footer .container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+
+.footer .container .box{
+    flex:0.5 0.5 9rem ;
+}
+
+.footer .container .box h3{
+    color: #333;
+    font-size: 1.5rem;
+    padding: 0.9rem 0;
+    font-weight: bold;
+}
+.footer .container .box a{
+    display: block;
+    color: #5e5e5e;
+    
+    padding: 1rem 0;
+}
+.footer .container .box a:hover{
+    color: rgb(21, 149, 235);
+    text-decoration: underline;
+}
+
+.footer .container .box  img{
+    margin-top: 1 rem;
+   
+}
+
+
+.credit {
+    margin: 0; /* Remove default margin */
+}
+.credit span {
+    font-weight: bold; /* Make the name bold */
+}
+
+
+
+
+
+   /* For medium devices (tablets, 768px and above) */
+@media (max-width: 768px) {
+.carousel-image-size {
+height: 60vh; /* Adjust image height */
+}
+.carousel-caption{
+    justify-content: center;
+   
+
+}
+.carousel-caption h5 {
+font-size: 25px; /* Smaller heading on tablets */
+justify-content: center;
+margin-top:10px;
+display: flex;
+}
+.carousel-caption p {
+font-size: 18px; /* Smaller paragraph text */
+width: 80%; /* Narrower width for better readability */
+justify-content: center;
+}
+}
+
+/* For small devices (mobile phones, 576px and below) */
+@media (max-width: 576px) {
+.carousel-image-size {
+height: 30vh; /* Smaller image height */
+}
+.carousel-caption{
+    justify-content: center;
+    visibility:visible;
+    margin-bottom: -100px;
+}
+
+.carousel-caption h5 {
+font-size: 15px; /* Smaller heading on mobile */
+}
+.carousel-caption p {
+font-size: 10px; /* Smaller paragraph text */
+width: 90%; /* Make the paragraph narrower on mobile */
+}
+.hero-section h1{
+    align-items: center;
+    justify-content: center;
+}
+
+}
